@@ -1,8 +1,8 @@
-I am giving a 40 min talk at EMEA Dev Summit 2026.
-I discussed the title and abstract of the talk in a Microsoft Teams chat with Arlin Ciceki, please use workiq to retrieve them.
+I am giving a 15 min talk at AgentCon Silicon Valley.
+I discussed the title and abstract of the talk in a Microsoft Teams chat with Dona Sarkar, please use workiq to retrieve them.
 
-For the title slide, create an image following these instructions: a Java developer wearing a JDuchess T-shirt is working on her laptop at the terrace of a Parisian café. It's morning, she is lit by a rising sun. In the distance, the Eiffel Tower is visible. Above her against a blue sky, a gigantic complex and multicolored structure representing a complex software project is being assembled by a swarm of flying robots. They have different shapes and colors, some reminiscent of droids from Star Wars. They use various tools. It is clear that she is controlling this fleet of robots.
-Use the presentation title, and as speakers: Patrick Chanezon, VP Developer Relations, Microsoft.
+For the title slide, create an image following these instructions: a female Python developer wearing a Jedi robe is working on her laptop at the terrace of a café in Silicon Valley. It's morning, she is lit by a rising sun. In the distance, Moffet field hangar one  is visible, and beyond, the Santa Cruz Mountains. Above her against a blue sky, a gigantic complex and multicolored structure representing a complex software project is being assembled by a swarm of flying robots. They have different shapes and colors, some reminiscent of droids from Star Wars. They use various tools. It is clear that she is controlling this fleet of robots.
+Use the presentation title, and as speakers: Dona Sarkar & Patrick Chanezon, Developer Relations, Microsoft.
 
 After the agenda slide add a slide titled "Teaching an old dog new tricks" with illustration image linkedin-dog.jpg.
 
